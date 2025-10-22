@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inclusão + Sustentabilidade: Recomeçar Juntos</title>
+    <!-- Carregando Tailwind CSS para um design moderno e responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuração do Tailwind para usar a fonte Inter e cores personalizadas -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#1E3A8A', // Azul escuro profundo (Dignidade/Confiança)
+                        'secondary': '#F59E0B', // Âmbar vibrante (Oportunidade/Energia)
+                        'accent': '#3B82F6', // Azul claro (Crescimento/Esperança)
+                        'background': '#D3D3D3', // Fundo muito escuro
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- Estilos customizados para transições e efeitos -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        /* Efeito gradiente sutil para a seção Hero */
+        .hero-bg {
+            background: linear-gradient(135deg, var(--tw-colors-primary) 0%, var(--tw-colors-accent) 100%);
+        }
+        
+        /* Transições suaves para interatividade */
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+
+</head>
+<body class="font-sans bg-background text-gray-800 antialiased">
+
+    <!-- Navbar/Header Fixo -->
+    <header class="sticky top-0 z-50 bg-white shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-extrabold text-primary tracking-tight">
+                Recomeçar Juntos
+            </h1>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#problema" class="text-gray-600 hover:text-primary transition duration-300 font-medium">Problema</a>
+                <a href="#solucao" class="text-gray-600 hover:text-primary transition duration-300 font-medium">Solução</a>
+                <a href="#rentabilidade" class="text-gray-600 hover:text-primary transition duration-300 font-medium">ROI Social</a>
+                <a href="#concorrentes" class="text-gray-600 hover:text-primary transition duration-300 font-medium">Diferenciais</a>
+            </nav>
+            <button onclick="showSupportModal()" class="bg-secondary hover:bg-amber-600 text-primary font-bold py-2.5 px-6 rounded-full shadow-lg transition duration-300 transform hover:scale-105 border-2 border-primary">
+                APOIE AGORA
+            </button>
+        </div>
+    </header>
+
+    <!-- 1. HOME (Proposta de Valor Central) -->
+    <section id="home" class="hero-bg text-white py-24 md:py-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-5xl sm:text-7xl font-black mb-4 leading-tight drop-shadow-lg">
+                Inclusão + Sustentabilidade
+            </h2>
+            <h3 class="text-xl sm:text-3xl font-light max-w-4xl mx-auto mb-8 opacity-90">
+                Uma chance para unir solução e reintegração.
+            </h3>
+            <p class="text-lg sm:text-xl font-semibold mb-12">
+                Nossa Visão: Cidade mais limpa, vidas reconstruídas.
+            </p>
+            <button onclick="scrollToSection('solucao')" class="bg-secondary text-primary font-black py-4 px-10 rounded-xl shadow-2xl transition duration-300 transform hover:scale-105 hover:shadow-secondary/70">
+                Recomeçar é possível, juntos.
+            </button>
+        </div>
+    </section>
+
+    <!-- 2. PROBLEMA (O Desafio que o Projeto Resolve) -->
+    <section id="problema" class="py-20 md:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-4xl font-extrabold text-center mb-16 text-primary border-b-4 border-accent inline-block pb-1">
+                O Desafio Que Resolvemos
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                
+                <!-- Problema Social -->
+                <div class="bg-red-50 p-8 rounded-2xl shadow-xl border-l-8 border-red-500 card-hover transition duration-300">
+                    <h4 class="text-2xl font-bold mb-4 text-red-700">Problema Social (Reintegração)</h4>
+                    <p class="text-gray-700 text-lg">
+                        Mulheres privadas de liberdade querem recomeçar. A falta de oportunidades dignas de trabalho é o maior obstáculo para a reintegração e a redução da reincidência.
+                    </p>
+                </div>
+
+                <!-- Problema Público -->
+                <div class="bg-blue-50 p-8 rounded-2xl shadow-xl border-l-8 border-blue-500 card-hover transition duration-300">
+                    <h4 class="text-2xl font-bold mb-4 text-blue-700">Problema Público (Infraestrutura)</h4>
+                    <p class="text-gray-700 text-lg">
+                        Escolas precisam de apoio na limpeza. Ambientes sujos ou mal cuidados impactam diretamente a saúde e o desempenho educacional de milhares de estudantes.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SOLUÇÃO (Descrição do Serviço / Produto) -->
+    <section id="solucao" class="py-20 md:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-4xl font-extrabold text-center mb-16 text-primary border-b-4 border-secondary inline-block pb-1">
+                Nossa Solução: Limpeza das Escolas
+            </h3>
+            <div class="max-w-4xl mx-auto space-y-8 text-center">
+                
+                <!-- Ação Principal -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border-b-4 border-primary/50">
+                    <h4 class="text-2xl font-bold mb-2 text-primary">A Ação Principal</h4>
+                    <p class="text-gray-700 text-lg">
+                        As internas limpam escolas após o horário de aula, garantindo o ambiente impecável para o próximo dia letivo.
+                    </p>
+                </div>
+
+                <!-- Princípios de Trabalho -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border-b-4 border-primary/50">
+                    <h4 class="text-2xl font-bold mb-2 text-primary">Princípios de Trabalho</h4>
+                    <p class="text-gray-700 text-lg">
+                        Todo o trabalho é conduzido com responsabilidade e supervisão, garantindo a qualidade do serviço e a segurança de todos.
+                    </p>
+                </div>
+                
+                <!-- Status Atual -->
+                <div class="p-6 bg-secondary/10 rounded-xl shadow-lg border-4 border-secondary">
+                    <h4 class="text-2xl font-bold mb-2 text-secondary">Status Atual</h4>
+                    <p class="text-gray-700 text-lg font-semibold">
+                        O projeto já começou. Com apoio, ele pode crescer e alcançar mais escolas e mulheres.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. RENTABILIDADE (ROI Social e Econômico) -->
+    <section id="rentabilidade" class="py-20 md:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-4xl font-extrabold text-center mb-16 text-primary border-b-4 border-secondary inline-block pb-1">
+                Rentabilidade: O Seu Retorno (ROI)
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Card 1: ROI Social Imediato -->
+                <div class="p-6 bg-primary/10 rounded-xl shadow-lg card-hover transition duration-300 text-center">
+                    <span class="text-4xl block mb-2 text-primary">⭐</span>
+                    <h4 class="text-lg font-bold mb-2 text-primary">Recomeço Digno</h4>
+                    <p class="text-sm text-gray-700">Recomeço com dignidade para as participantes.</p>
+                </div>
+
+                <!-- Card 2: ROI Social a Longo Prazo -->
+                <div class="p-6 bg-primary/10 rounded-xl shadow-lg card-hover transition duration-300 text-center">
+                    <span class="text-4xl block mb-2 text-primary">🤝</span>
+                    <h4 class="text-lg font-bold mb-2 text-primary">Inclusão Social</h4>
+                    <p class="text-sm text-gray-700">Menos preconceito, mais oportunidade (Redução da reincidência).</p>
+                </div>
+
+                <!-- Card 3: Benefício Educacional -->
+                <div class="p-6 bg-primary/10 rounded-xl shadow-lg card-hover transition duration-300 text-center">
+                    <span class="text-4xl block mb-2 text-primary">📚</span>
+                    <h4 class="text-lg font-bold mb-2 text-primary">Apoio à Educação</h4>
+                    <p class="text-sm text-gray-700">Apoio direto, melhorando o ambiente escolar para estudantes.</p>
+                </div>
+
+                <!-- Card 4: ROI Econômico / Eficiência -->
+                <div class="p-6 bg-primary/10 rounded-xl shadow-lg card-hover transition duration-300 text-center">
+                    <span class="text-4xl block mb-2 text-primary">💰</span>
+                    <h4 class="text-lg font-bold mb-2 text-primary">Economia Pública</h4>
+                    <p class="text-sm text-gray-700">Otimiza recursos públicos e gera eficiência na gestão.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CONCORRENTES (Alternativas e Diferencial) -->
+    <section id="concorrentes" class="py-20 md:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-4xl font-extrabold text-center mb-16 text-primary border-b-4 border-secondary inline-block pb-1">
+                Nosso Diferencial Competitivo
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+                <!-- Área 1: Limpeza Escolar -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl border-t-4 border-secondary">
+                    <h4 class="text-2xl font-bold mb-3 text-secondary">Foco na Limpeza Escolar</h4>
+                    <p class="font-semibold text-gray-700 mb-2">Alternativa:</p>
+                    <p class="text-gray-600 mb-4">Empresas de limpeza terceirizadas ou equipes internas.</p>
+                    <p class="font-semibold text-primary mb-2">Nosso Diferencial:</p>
+                    <p class="text-gray-700 font-medium">Oferecemos serviço de qualidade com **impacto social** garantido em um único contrato, maximizando o valor para a cidade.</p>
+                </div>
+
+                <!-- Área 2: Reintegração Social -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl border-t-4 border-secondary">
+                    <h4 class="text-2xl font-bold mb-3 text-secondary">Foco na Reintegração Social</h4>
+                    <p class="font-semibold text-gray-700 mb-2">Alternativa:</p>
+                    <p class="text-gray-600 mb-4">Programas de qualificação profissional sem colocação de emprego imediata.</p>
+                    <p class="font-semibold text-primary mb-2">Nosso Diferencial:</p>
+                    <p class="text-gray-700 font-medium">Proporcionamos **trabalho real, remunerado e com supervisão**, provando a capacidade das participantes e combatendo o preconceito.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chamada para Ação Final -->
+    <section class="py-16 bg-primary text-white text-center">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl font-bold mb-4">
+                Recomeçar Juntos: O investimento social é a melhor forma de economia pública.
+            </h3>
+            <button onclick="showSupportModal()" class="bg-secondary text-primary font-black py-3 px-8 rounded-full text-lg shadow-2xl transition duration-300 transform hover:scale-105 mt-4">
+                EU QUERO APOIAR E FAZER PARTE!
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2025 Projeto Recomeçar Juntos | Inclusão + Sustentabilidade.</p>
+            <p class="mt-2 text-gray-400">Desenvolvendo a Cidade, Reconstruindo Vidas.</p>
+        </div>
+    </footer>
+
+    <!-- Modal Customizado para "Apoie Agora" (Emula o redirecionamento) -->
+    <div id="support-modal" class="fixed inset-0 bg-gray-900 bg-opacity-80 z-[100] hidden items-center justify-center p-4">
+        <div class="bg-white p-8 rounded-xl shadow-2xl max-w-sm w-full transform transition-all duration-300 border-t-4 border-secondary">
+            <h4 class="text-2xl font-bold mb-4 text-primary">Seu Apoio é Vital!</h4>
+            <p class="text-gray-700 mb-6">
+                Obrigado pelo seu interesse em nos apoiar! Para esta demonstração, imagine que você seria redirecionado(a) para a página de doação ou formulário de parceria.
+            </p>
+            <button onclick="closeSupportModal()" class="w-full bg-secondary hover:bg-amber-600 text-primary font-semibold py-3 rounded-lg transition duration-300">
+                Continuar
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript para Interação (Rolagem suave e Modal) -->
+    <script>
+        // Função para rolagem suave
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // Funções do Modal Customizado
+        const supportModal = document.getElementById('support-modal');
+
+        function showSupportModal() {
+            supportModal.classList.remove('hidden');
+            supportModal.classList.add('flex');
+            // Fechar ao clicar fora do modal
+            supportModal.onclick = (event) => {
+                if (event.target === supportModal) {
+                    closeSupportModal();
+                }
+            };
+        }
+
+        function closeSupportModal() {
+            supportModal.classList.add('hidden');
+            supportModal.classList.remove('flex');
+            supportModal.onclick = null; // Remove o listener ao fechar
+        }
+    </script>
+
+</body>
+</html>
